@@ -1,0 +1,7 @@
+{
+  "name": "NumisTrack",
+  "description": "A smart coin collection tracker that uses AI to identify coins from photos and manage your numismatic ledger.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
